@@ -1,0 +1,99 @@
+/* auth-style.css */
+/* === Global Reset === */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f8fafc;
+    color: #333;
+    margin: 0;
+    min-height: 100vh;
+}
+
+/* === Navbar === */
+.main-navbar {
+    background: #fff;
+    border-bottom: 1px solid #eaeaea;
+}
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 0.5px;
+}
+.navbar-nav .btn-login,
+.navbar-nav .btn-register {
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+.navbar-nav .btn-login:hover {
+    background-color: #2563eb;
+    color: #fff !important;
+}
+.navbar-nav .btn-register {
+    background-color: #2563eb;
+    color: #fff !important;
+}
+.navbar-nav .btn-register:hover {
+    background-color: #1e40af;
+}
+
+/* === Main Content === */
+.page-content {
+    background: #f1f5f9;
+    min-height: 80vh;
+}
+
+/* === Card === */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
+.card-header {
+    background-color: #fff;
+    font-weight: 600;
+    font-size: 1.1rem;
+    border-bottom: none;
+}
+
+/* === Form === */
+.form-control {
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    padding: 12px 14px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+.form-control:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 0.2rem rgba(37,99,235,0.15);
+}
+.btn-primary {
+    background-color: #2563eb;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 18px;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+.btn-primary:hover {
+    background-color: #1e40af;
+}
+.text-muted a {
+    color: #2563eb;
+    text-decoration: none;
+}
+.text-muted a:hover {
+    text-decoration: underline;
+}
+
+/* === Footer === */
+.footer {
+    background: #fff;
+    border-top: 1px solid #e5e7eb;
+}
+
+/* === Mobile tweaks === */
+@media (max-width: 768px) {
+    .navbar-brand { font-size: 1.2rem; }
+    .btn-login, .btn-register { font-size: 13px; }
+}
